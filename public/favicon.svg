@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="treeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1B5E20;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="trunkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#5D4037;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3E2723;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Trunk -->
+  <path d="M 45 60 L 45 90 C 45 95 55 95 55 90 L 55 60 Z" fill="url(#trunkGrad)" />
+  
+  <!-- Leaves -->
+  <path d="M 50 10 C 20 10 10 40 30 50 C 15 50 10 70 25 80 C 40 80 45 75 50 75 C 55 75 60 80 75 80 C 90 70 85 50 70 50 C 90 40 80 10 50 10 Z" fill="url(#treeGrad)" stroke="#1B5E20" stroke-width="2" stroke-linejoin="round"/>
+</svg>
